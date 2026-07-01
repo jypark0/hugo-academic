@@ -6,12 +6,12 @@ title: Jung Yeon Park
 superuser: true
 
 # Role/position
-role: Ph.D. Student
+role: ML Scientist
 
 # Organizations/Affiliations to show in About widget
 organizations:
-- name: Northeastern University
-  url: "https://www.khoury.northeastern.edu/"
+- name: Profluent Bio
+  url: "https://www.profluent.bio/"
 
 # Short bio (displayed in user profile at end of posts)
 bio: ""
@@ -26,7 +26,7 @@ education:
   courses:
   - course: Ph.D. in Computer Science
     institution: Northeastern University
-    year: 2019 ~ present
+    year: 2019 ~ 2025
   - course: M.S. in Computer Science
     institution: Northeastern University
     year: 2022
@@ -73,6 +73,4 @@ highlight_name: true
 user_groups: []
 ---
 
-I am a Ph.D. candidate at the [GRAIL Lab](https://www.ccs.neu.edu/home/lsw/grail.html) and [Geometric Learning Lab](http://www.robinwalters.com/pages/geometric-learning-lab.html) at Northeastern University, advised by [Lawson Wong](https://www.ccs.neu.edu/home/lsw/) and [Robin Walters](http://www.robinwalters.com/index.html). My research interests are in imitation learning and symmetry. I aim to apply strong inductive biases like symmetry or expert demonstrations to learning algorithms so that they can be more efficient and generalize. I've also worked on making imitation learning more robust with learned dynamics models, predicting complex dynamics over meshes, and on multiresolution tensor models for spatial analysis.
-
-**I am currently on the job market for industry research positions, please see my [CV](files/cv.pdf). Feel free to reach out at park.jungy at northeastern dot edu.**
+I am currently a machine learning scientist at [Profluent Bio](https://www.profluent.bio/) working on pretraining frontier protein foundation models for gene editing and antibodies. Previously, I did my Ph.D. at the [GRAIL Lab](https://www.ccs.neu.edu/home/lsw/grail.html) and [Geometric Learning Lab](http://www.robinwalters.com/pages/geometric-learning-lab.html) at Northeastern University, advised by [Lawson Wong](https://www.ccs.neu.edu/home/lsw/) and [Robin Walters](http://www.robinwalters.com/index.html). I worked on incorporating symmetries into deep learning, addressing limitations of equivariant neural networks in cases where symmetries are imperfect or unknown. I am broadly interested in how to make machine learning more efficient and generalizable, and have also worked on making imitation learning more robust with learned dynamics models, predicting complex dynamics over meshes, and on multiresolution tensor models for spatial analysis.
